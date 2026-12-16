@@ -7,7 +7,6 @@ class Loan {
   final String note;
   final String borrowedAt;
   final String? returndAt;
-  final int synced;
 
   const Loan({
     this.id,
@@ -16,6 +15,5 @@ class Loan {
     required this.note,
     required this.borrowedAt,
     this.returndAt,
-    this.synced = 0
   });
 }

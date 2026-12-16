@@ -1,14 +1,11 @@
-class AppUser {
+class User {
   final int? id;
   final String name;
-  final String? authId;
-  final int synced;
 
 
-  const AppUser({
+
+  const User({
     this.id,
     required this.name, 
-    this.authId,
-    this.synced = 0
   });
 }
